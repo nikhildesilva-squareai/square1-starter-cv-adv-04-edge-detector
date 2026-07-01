@@ -1,0 +1,26 @@
+{
+  "teacher_model": {
+    "mean_ms": 45.0,
+    "std_ms": 3.2,
+    "fps": 22.2
+  },
+  "student_model": {
+    "mean_ms": 12.0,
+    "std_ms": 1.1,
+    "fps": 83.3
+  },
+  "quantized_student": {
+    "mean_ms": 8.0,
+    "std_ms": 0.7,
+    "fps": 125.0
+  },
+  "hardware": "NVIDIA Jetson Orin Nano (simulated)",
+  "input_shape": [
+    1,
+    3,
+    320,
+    320
+  ],
+  "num_warmup": 10,
+  "num_runs": 100
+}
